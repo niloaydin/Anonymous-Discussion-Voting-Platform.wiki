@@ -1,6 +1,7 @@
 ## Usecase Diagram for Online Discussion & Voting Platform
 
-![use-case drawio](https://github.com/user-attachments/assets/65c44102-1ebf-468d-a965-fbe1f73caedd)
+![usecase-yeni drawio](https://github.com/user-attachments/assets/c9b4b141-fa1c-4f34-ae75-d00668370b77)
+
 
 ## Class Diagram for Online Discussion & Voting Platform
 
