@@ -4,5 +4,6 @@
 
 ## Class Diagram for Online Discussion & Voting Platform
 
-![class drawio](https://github.com/user-attachments/assets/1d05c7d6-0029-4695-b0e3-55b3b6be1861)
+![class-nilo drawio](https://github.com/user-attachments/assets/f6157f25-d0b7-4c5a-b5f7-656c226485ce)
+
 
