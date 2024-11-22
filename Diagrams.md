@@ -11,3 +11,6 @@
 ### Sequence Diagram for Discussion Creation
 
 ![sequence](https://github.com/user-attachments/assets/57d2f77c-27c9-428e-a4eb-cca7703e1459)
+
+### Sequence Diagram for Voting Period
+![voting-sequence](https://github.com/user-attachments/assets/9b02a773-9a26-43a6-bbc0-a570a319f20d)
