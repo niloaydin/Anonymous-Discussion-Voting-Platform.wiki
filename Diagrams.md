@@ -7,4 +7,7 @@
 
 ![class-nilo drawio](https://github.com/user-attachments/assets/f6157f25-d0b7-4c5a-b5f7-656c226485ce)
 
+## Sequence Diagram
+### Sequence Diagram for Discussion Creation
 
+![sequence](https://github.com/user-attachments/assets/57d2f77c-27c9-428e-a4eb-cca7703e1459)
