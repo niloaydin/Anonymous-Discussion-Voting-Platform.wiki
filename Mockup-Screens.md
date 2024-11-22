@@ -1,3 +1,5 @@
+This page contains the mockup screens for the project.
+
 ### Home Page
 ![New Screen](https://github.com/user-attachments/assets/43c8e242-5cd1-4292-b5f1-1c8b72899234)
 
