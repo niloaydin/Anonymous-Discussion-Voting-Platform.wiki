@@ -14,3 +14,8 @@
 
 ### Sequence Diagram for Voting Period
 ![voting-sequence](https://github.com/user-attachments/assets/9b02a773-9a26-43a6-bbc0-a570a319f20d)
+
+## ER Diagram
+![ER (1)](https://github.com/user-attachments/assets/cc12c8e3-4acd-4734-a4a9-77e241cd7117)
+
+
