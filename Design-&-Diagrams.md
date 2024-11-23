@@ -1,3 +1,7 @@
+### Hi-Level Design
+![hi-level](https://github.com/user-attachments/assets/0e1196b0-7e62-406c-84b6-bc25f9c418ec)
+
+
 ## Usecase Diagram for Online Discussion & Voting Platform
 
 ![usecase-yeni drawio](https://github.com/user-attachments/assets/c9b4b141-fa1c-4f34-ae75-d00668370b77)
