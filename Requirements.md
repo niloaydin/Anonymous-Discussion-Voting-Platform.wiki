@@ -16,12 +16,9 @@
 ## 3. Pros and Cons Discussion
 - **FR 3.1**: The system shall allow participants to add comments under the "Pros" and "Cons" sections.
 - **FR 3.2**: The system shall clearly differentiate between "Pros" and "Cons" sections.
-- **FR 3.3**: The system shall allow the discussion creator to delete comments posted by others.
-- **FR 3.4**: The system shall allow participants to delete their own comments (mechanism for this in a non-authenticated system to be clarified).
-- **FR 3.4**: The system may detect and warn users when their comments are similar to existing comments to prevent duplicate content.
 
 ## 4. Voting System
-- **FR 4.1**: The system shall provide a Yes/No voting mechanism after the discussion period ends.
+- **FR 4.1**: The system shall provide a Yes/No/Abstein voting mechanism after the discussion period ends.
 - **FR 4.2**: The system shall allow participants to cast their votes within the predefined voting period.
 - **FR 4.3**: The system shall notify specific participants via email when the voting period starts.
 - **FR 4.4**: After voting ends, the system shall display the results (percentage of "Yes" and "No").
