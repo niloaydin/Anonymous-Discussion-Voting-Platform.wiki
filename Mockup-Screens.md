@@ -20,7 +20,8 @@ This page contains the mockup screens for the project.
 ![add_email_collector](https://github.com/user-attachments/assets/05c7260b-3773-4e90-b3a7-be6eb0765b9d)
 
 ### Voting Page
-![Poll Screen](https://github.com/user-attachments/assets/b5afa316-e6f7-47c7-8709-e09150519cc1)
+![Screenshot 2024-12-28 175526](https://github.com/user-attachments/assets/f7ee34cf-3b0f-4376-87c4-51ba68878651)
+
 
 ### Submit Results For Admin
 ![submit_results](https://github.com/user-attachments/assets/e545be0b-00f5-4f56-944f-18996b56f505)
