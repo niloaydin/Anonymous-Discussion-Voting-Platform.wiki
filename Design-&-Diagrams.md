@@ -20,6 +20,7 @@
 ![voting-sequence](https://github.com/user-attachments/assets/9b02a773-9a26-43a6-bbc0-a570a319f20d)
 
 ## ER Diagram
-![ER (1)](https://github.com/user-attachments/assets/cc12c8e3-4acd-4734-a4a9-77e241cd7117)
 
 
+
+![new_ER](https://github.com/user-attachments/assets/721700f8-50ca-42ac-8277-be52a4694ee1)
