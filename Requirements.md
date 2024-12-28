@@ -32,12 +32,8 @@
 
 ## 6. Notifications and Email Communication
 - **FR 6.1**: The system shall send a notification email to specific participants at the start of the discussion and the voting period.
-- **FR 6.2**: The system shall notify the discussion creator when the discussion and voting periods end.
+- **FR 6.2**: The system shall notify the discussion creator when the discussion period end.
 
-## 7. Discussion Moderation
-- **FR 7.1**: The discussion creator shall have the ability to delete or remove comments made by participants.
-- **FR 7.2**: The system shall allow participants to delete their own comments.
-
-## 8. Result Display
+## 7. Result Display
 - **FR 8.1**: The system shall show the voting results once the voting period is complete.
 - **FR 8.2**: The system shall allow the discussion creator to select which groups’ results to display, such as all participants, specific groups (e.g., gender, age), or combinations thereof.
